@@ -1,0 +1,174 @@
+REDISEÑO WEB - LA 6
+===================
+
+CONCEPTO
+--------
+Diseño inspirado en la estructura comercial de grandes tiendas de muebles:
+- hero promocional
+- categorías destacadas
+- inspiración de ambientes
+- catálogo
+- fabricación a medida
+- venta empresarial
+- red de seis locales
+
+La 6 aparece como fábrica y showroom principal.
+Los otros cinco aparecen como puntos de venta de la red.
+
+PALETA
+------
+#A4202B rojo principal
+#76222F vino
+#1D1D1A negro cálido
+#F4EBDD beige claro
+
+IMÁGENES
+--------
+Reemplaza los archivos de assets/images/ manteniendo exactamente sus nombres.
+
+HERO
+----
+hero-1.jpg
+hero-2.jpg
+hero-3.jpg
+
+Cambian automáticamente cada 15 segundos.
+
+PROCESO
+-------
+proceso-idea.jpg
+proceso-diseno.jpg
+proceso-materiales.jpg
+proceso-fabricacion.jpg
+proceso-acabados.jpg
+proceso-entrega.jpg
+
+LOGOS
+-----
+assets/logos/logo-principal.png
+assets/logos/local-2.png
+assets/logos/local-3.png
+assets/logos/local-4.png
+assets/logos/local-5.png
+assets/logos/local-6.png
+
+WHATSAPP
+--------
+Abre assets/js/main.js y reemplaza:
+573000000000
+por el número real de la empresa.
+
+GITHUB PAGES
+------------
+Sube index.html y assets/ directamente a la raíz del repositorio.
+
+
+REDES SOCIALES
+--------------
+En index.html, busca la sección:
+TOPBAR / REDES Y CONTACTO
+
+Reemplaza los href="#" por los enlaces reales de:
+- Instagram
+- Facebook
+- TikTok
+
+El botón de WhatsApp superior y el botón flotante utilizan el mismo número
+configurado en assets/js/main.js.
+
+
+MULTIMEDIA PREMIUM
+------------------
+La nueva versión incluye:
+
+1. Video automático en el primer slide del hero:
+   assets/videos/hero-fabrica.mp4
+
+2. Galería interactiva con videos:
+   assets/videos/fabricacion.mp4
+   assets/videos/acabados.mp4
+   assets/videos/ambientes.mp4
+
+3. Carrusel horizontal de ambientes:
+   assets/images/room-1.jpg a room-5.jpg
+
+Los MP4 incluidos son demostrativos. Reemplázalos por videos reales
+manteniendo exactamente los mismos nombres.
+
+RECOMENDACIÓN PARA VIDEO
+------------------------
+- Formato MP4 H.264
+- Sin audio para el hero
+- 1920x1080 o 1280x720
+- 5 a 15 segundos para hero
+- 10 a 45 segundos para videos de proceso
+- Comprimirlos antes de subir para no ralentizar la web
+
+
+CAMBIOS SOLICITADOS
+-------------------
+- Tipografía Aileron en los títulos grandes.
+- Eliminada la sección/formulario "Cuéntanos qué quieres fabricar".
+- Añadida sección final con WhatsApp, Instagram, Facebook y TikTok.
+- Se mantienen videos, carruseles, imágenes interactivas y diseño responsive.
+
+CONFIGURACIÓN
+-------------
+1. WhatsApp:
+   assets/js/main.js
+   Cambia 573000000000 por el número real.
+
+2. Redes:
+   index.html
+   Reemplaza href="#" de Instagram, Facebook y TikTok por las URLs reales.
+
+
+REVISION FINAL
+--------------
+Se corrigieron:
+- "Ver catàlogo" -> "Ver catálogo".
+- "Muebleria Arcoiris" -> "Mueblería Arcoíris".
+- "Cienaga" -> "Ciénaga".
+- Formato de direcciones.
+- Enlaces WhatsApp de los 5 locales secundarios con prefijo internacional +57.
+- Enlaces del footer a Instagram, Facebook y WhatsApp.
+- Se eliminó la franja de beneficios.
+- Se eliminó la sección estática "Inspírate" para evitar repetición.
+- Se conserva "Explora ambientes" por ser más interactiva.
+
+PENDIENTE DEL CLIENTE
+---------------------
+Muebles Yeimmi todavía no tiene un enlace completo de Google Maps.
+El botón "Cómo llegar" quedó deshabilitado hasta recibir el enlace correcto.
+
+NOTA FACEBOOK
+-------------
+El enlace actual suministrado es https://www.facebook.com/share
+Si existe una URL directa de la página de Muebles La 6, conviene reemplazarla.
+
+
+REVISION PROFESIONAL - CAMBIOS APLICADOS
+-----------------------------------------
+- Se corrigieron enlaces del menú que apuntaban a una sección inexistente (#categorias).
+- Dormitorios, Salas, Comedores y Colchones ahora llevan al catálogo.
+- Se reemplazaron textos internos/de desarrollo por textos comerciales para el cliente.
+- "Acabados que marcan diferencia" -> "Acabados que marcan la diferencia".
+- Se eliminó un posible texto duplicado "DESDE LA FÁBRICA".
+- Se limpió el <source src=""> vacío del modal de video.
+- Los CTA de WhatsApp ahora tienen enlace real incluso si JavaScript falla.
+- Se añadió TikTok al footer.
+- Se mejoraron textos alternativos de productos.
+- Se ajustaron direcciones y nombre de marca en el copyright.
+- Se eliminó el archivo duplicado/erróneo logo-principa.png.
+- Se añadieron estilos básicos de accesibilidad y reducción de movimiento.
+
+PENDIENTES REALES
+-----------------
+1. Muebles Yeimmi todavía no tiene enlace de Google Maps.
+2. El enlace de Facebook suministrado (https://www.facebook.com/share) es genérico.
+   Conviene reemplazarlo por la URL directa de la página oficial cuando la tengan.
+
+AUDITORIA
+---------
+Enlaces internos rotos detectados después de la corrección: []
+Rutas locales faltantes: []
