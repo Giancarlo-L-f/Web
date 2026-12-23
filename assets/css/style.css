@@ -1,0 +1,1515 @@
+/* PALETA TOMADA DE LA REFERENCIA SUMINISTRADA
+   Rojo:       #A4202B
+   Vino:       #76222F
+   Negro cálido:#1D1D1A
+   Beige claro:#F4EBDD
+*/
+
+:root{
+  --red:#A4202B;
+  --wine:#76222F;
+  --wine-dark:#551824;
+  --ink:#1D1D1A;
+  --beige:#F4EBDD;
+  --beige-2:#F4EBDD;
+  --white:#FFFFFF;
+  --soft:#FAF8F4;
+  --muted:#706B66;
+  --line:rgba(29,29,26,.12);
+  --shadow:0 18px 55px rgba(37,20,20,.12);
+}
+/* QUITAR TODAS LAS SOMBRAS */
+*{
+  box-shadow:none !important;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:"Manrope",sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none}
+.container{max-width:1240px}
+
+.topbar{
+  background:var(--red);
+  color:#fff;
+  font-size:.78rem;
+  padding:8px 0;
+}
+.topbar a,.topbar span{color:#fff}
+.topbar i{margin-right:6px}
+
+.main-nav{
+  background:rgba(255,255,255,.97);
+  border-bottom:1px solid var(--line);
+  padding:11px 0;
+  backdrop-filter:blur(14px);
+}
+.navbar-brand strong{display:block;color:var(--wine);font-weight:800;letter-spacing:.08em}
+.navbar-brand small{display:block;color:var(--muted);font-size:.62rem}
+.brand-logo{width:80px;height:80px;object-fit:contain}
+.nav-link{color:var(--ink)!important;font-size:.86rem;font-weight:700;margin:0 .4rem}
+.nav-link:hover{color:var(--red)!important}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.nav-icon{width:40px;height:40px;display:grid;place-items:center;color:var(--wine);font-size:1.2rem}
+
+.btn-brand{background:var(--red);color:#fff;border:1px solid var(--red);border-radius:7px;font-weight:750;padding:.76rem 1.2rem}
+.btn-brand:hover{background:var(--wine);border-color:var(--wine);color:#fff}
+.btn-outline-brand{border:1px solid var(--wine);color:var(--wine);border-radius:7px;font-weight:750}
+.btn-outline-brand:hover{background:var(--wine);color:#fff}
+
+.hero .carousel-item{height:min(72vh,720px);min-height:570px;position:relative}
+.hero .carousel-item img{width:100%;height:100%;object-fit:cover}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,14,12,.74),rgba(20,14,12,.30) 55%,rgba(20,14,12,.08))}
+.hero-content{position:absolute;inset:0;display:flex;align-items:center}
+.hero-copy{max-width:650px;color:#fff}
+.hero-kicker{font-size:.78rem;font-weight:800;letter-spacing:.18em;color:#FFFFFF}
+.hero-copy h1,.hero-copy h2{font-family:"DM Serif Display",serif;font-size:clamp(3.5rem,6vw,6.5rem);line-height:.92;margin:12px 0 18px}
+.hero-copy p{font-size:1.08rem;line-height:1.7;max-width:570px;color:rgba(255,255,255,.9)}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn-light-brand{background:#fff;color:var(--wine);border:1px solid #fff;border-radius:7px;font-weight:800;padding:.85rem 1.2rem}
+.btn-light-brand:hover{background:var(--beige);color:var(--wine)}
+.btn-outline-light{border:1px solid #fff;color:#fff;border-radius:7px;font-weight:750;padding:.85rem 1.2rem}
+.btn-outline-light:hover{background:#fff;color:var(--wine)}
+.carousel-indicators [data-bs-target]{width:9px;height:9px;border-radius:50%;border:0}
+
+.benefits{background:#fff;border-bottom:1px solid var(--line)}
+.benefit{padding:24px 16px;display:flex;gap:14px;align-items:center;border-right:1px solid var(--line);height:100%}
+.benefit i{font-size:1.65rem;color:var(--red)}
+.benefit strong{display:block;font-size:.9rem}
+.benefit span{display:block;color:var(--muted);font-size:.76rem;margin-top:2px}
+
+.section-space{padding:100px 0}
+.beige-section{background:var(--beige)}
+.eyebrow{color:var(--red);font-size:.73rem;letter-spacing:.18em;font-weight:850;display:inline-block;margin-bottom:12px}
+.eyebrow.light{color:#efcbd0}
+.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.section-heading h2,.section-main-title{font-family:"DM Serif Display",serif;color:var(--ink);font-size:clamp(2.7rem,4.8vw,5rem);line-height:.96;margin:0}
+.section-heading p{max-width:500px}
+.section-text{color:var(--muted);line-height:1.8}
+.link-arrow{color:var(--wine);font-weight:800;white-space:nowrap}
+.link-arrow i{margin-left:7px}
+
+.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.category-card{color:var(--ink);background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 28px rgba(30,20,17,.07);transition:.22s ease}
+.category-card:hover{transform:translateY(-5px);color:var(--ink);box-shadow:var(--shadow)}
+.category-card img{width:100%;height:300px;object-fit:cover}
+.category-card div{padding:20px}
+.category-card h3{font-family:"DM Serif Display",serif;font-size:1.8rem;margin:0 0 5px}
+.category-card span{font-size:.8rem;color:var(--red);font-weight:800}
+
+.inspiration-grid{display:grid;grid-template-columns:1.35fr .8fr;grid-template-rows:280px 280px;gap:18px}
+.inspiration-grid article{position:relative;overflow:hidden;border-radius:16px}
+.inspiration-grid img{width:100%;height:100%;object-fit:cover}
+.inspiration-large{grid-row:1/3}
+.overlay-copy{position:absolute;inset:auto 0 0 0;padding:24px;color:#fff;background:linear-gradient(transparent,rgba(20,10,8,.82))}
+.overlay-copy span{font-size:.68rem;font-weight:800;letter-spacing:.14em}
+.overlay-copy h3{font-family:"DM Serif Display",serif;font-size:2rem}
+.overlay-copy a{color:#fff;font-weight:750}
+
+.principal-section{background:#fff}
+.principal-image{position:relative}
+.principal-image img{width:100%;height:600px;object-fit:cover;border-radius:18px}
+.principal-badge{position:absolute;left:20px;top:20px;background:var(--red);color:#fff;padding:9px 13px;border-radius:999px;font-size:.72rem;font-weight:850;letter-spacing:.06em}
+.principal-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.principal-points div{display:flex;gap:8px;align-items:flex-start}
+.principal-points i{color:var(--red);margin-top:3px}
+
+.process-section{background:var(--wine)}
+.process-intro{color:rgba(255,255,255,.76);line-height:1.8;margin:0}
+.process-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.process-card{min-height:210px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;isolation:isolate;border-radius:14px;background-size:cover;background-position:center;color:#fff;box-shadow:0 14px 34px rgba(0,0,0,.16)}
+.process-card::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,9,8,.90),rgba(20,9,8,.30));z-index:-1}
+.process-card span{font-size:.72rem;color:#f0c5ca;font-weight:850}
+.process-card i{font-size:1.8rem;width:54px;height:54px;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.18);border-radius:12px;backdrop-filter:blur(5px)}
+.process-card strong{font-size:.92rem}
+.process-card.idea{background-image:url("../images/proceso-idea.jpg")}
+.process-card.diseno{background-image:url("../images/proceso-diseno.jpg")}
+.process-card.materiales{background-image:url("../images/proceso-materiales.jpg")}
+.process-card.fabricacion{background-image:url("../images/proceso-fabricacion.jpg")}
+.process-card.acabados{background-image:url("../images/proceso-acabados.jpg")}
+.process-card.entrega{background-image:url("../images/proceso-entrega.jpg")}
+
+.product-card{height:100%;border:1px solid var(--line);background:#fff;border-radius:12px;overflow:hidden;transition:.2s ease}
+.product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.product-card img{width:100%;height:300px;object-fit:cover}
+.product-body{padding:18px}
+.product-body>span{font-size:.67rem;color:var(--red);font-weight:850;letter-spacing:.12em}
+.product-body h3{font-family:"DM Serif Display",serif;font-size:1.6rem;margin:6px 0}
+.product-body p{color:var(--muted);font-size:.83rem;line-height:1.6}
+.product-body a{color:var(--red);font-weight:800}
+.btn-beige{background:var(--beige);color:var(--wine);border-radius:7px;font-weight:800}
+
+.stores-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.store-card{position:relative;background:#fff;border:1px solid rgba(118,34,47,.12);border-radius:14px;padding:25px;box-shadow:0 8px 28px rgba(45,20,25,.05)}
+.store-card.principal{border:2px solid var(--red);box-shadow:0 14px 35px rgba(164,32,43,.13)}
+.principal-label{position:absolute;right:14px;top:14px;background:var(--red);color:#fff;font-size:.64rem;font-weight:850;text-transform:uppercase;letter-spacing:.1em;padding:6px 9px;border-radius:999px}
+.store-card img{height:80px;max-width:180px;object-fit:contain;margin-bottom:20px}
+.store-card h3{font-family:"DM Serif Display",serif;margin-bottom:2px}
+.store-card>span{color:var(--red);font-size:.75rem;font-weight:800}
+.store-card p{color:var(--muted);font-size:.82rem;margin:14px 0}
+
+
+.contact-section{background:#fff}
+.contact-list{display:grid;gap:13px;margin-top:26px}
+.contact-list a,.contact-list>div{display:flex;align-items:center;gap:13px;color:var(--ink)}
+.contact-list i{width:44px;height:44px;display:grid;place-items:center;background:var(--beige);color:var(--red);border-radius:50%;font-size:1.1rem}
+.contact-list strong,.contact-list small{display:block}
+.contact-list small{color:var(--muted);font-size:.75rem}
+.contact-form{background:var(--soft);border-radius:16px;padding:30px;border:1px solid var(--line)}
+.contact-form label{font-size:.78rem;font-weight:750;margin-bottom:6px}
+.form-control,.form-select{min-height:50px;border-radius:7px;border-color:var(--line)}
+.form-control:focus,.form-select:focus{border-color:var(--red);box-shadow:0 0 0 .2rem rgba(164,32,43,.10)}
+
+footer{background:#A4202B;color:rgba(255,255,255,.72);padding:58px 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.7fr repeat(3,1fr);gap:40px}
+.footer-logo{
+  width:180px;
+  height:auto;
+  max-height:120px;
+
+  object-fit:contain;
+
+  margin-bottom:18px;
+
+  filter:none;
+}
+footer h5{color:#fff;font-size:.92rem}
+footer a{display:block;color:rgba(255,255,255,.72);font-size:.82rem;margin:8px 0}
+footer a:hover{color:#fff}
+footer hr{border-color:rgba(255,255,255,.14);margin:36px 0 20px}
+.copyright{font-size:.75rem;margin:0}
+
+.whatsapp-float{position:fixed;right:18px;bottom:18px;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#25D366;color:#fff;font-size:1.5rem;z-index:1000;box-shadow:0 12px 30px rgba(0,0,0,.20)}
+
+@media(max-width:1199.98px){
+  .main-nav .navbar-collapse{padding-top:12px}
+  .nav-actions{padding-top:10px}
+  .process-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+@media(max-width:991.98px){
+  .hero .carousel-item{height:630px}
+  .benefit{border-bottom:1px solid var(--line)}
+  .section-heading{align-items:flex-start;flex-direction:column;gap:16px}
+  .category-grid{grid-template-columns:repeat(2,1fr)}
+  .principal-image img{height:500px}
+  .stores-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:767.98px){
+  .section-space{padding:74px 0}
+  .hero .carousel-item{height:620px}
+  .hero-copy h1,.hero-copy h2{font-size:3.6rem}
+  .hero-shade{background:linear-gradient(90deg,rgba(20,14,12,.80),rgba(20,14,12,.34))}
+  .category-grid{grid-template-columns:1fr}
+  .category-card img{height:270px}
+  .inspiration-grid{grid-template-columns:1fr;grid-template-rows:380px 260px 260px}
+  .inspiration-large{grid-row:auto}
+  .principal-points{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .stores-grid{grid-template-columns:1fr}
+  
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:430px){
+  .hero .carousel-item{height:640px}
+  .hero-copy h1,.hero-copy h2{font-size:3.15rem}
+  .hero-buttons{flex-direction:column;align-items:stretch}
+  .process-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+
+
+/* =========================================================
+   TOPBAR - REDES SOCIALES + WHATSAPP
+   ========================================================= */
+.topbar{
+  padding:7px 0;
+}
+
+.media-experience .eyebrow{
+  color:#A4202B !important;
+  font-size:1rem;
+  font-weight:850;
+  letter-spacing:.16em;
+}
+
+.store-buttons a:last-child{
+  margin-top:10px;
+}
+.topbar-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.topbar-message{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  white-space:nowrap;
+}
+
+.topbar-social{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:8px;
+}
+
+.social-label{
+  margin-right:3px;
+  font-size:.72rem;
+  opacity:.82;
+}
+
+.social-button{
+  width:36px;
+  height:36px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.28);
+
+  color:#fff !important;
+
+  padding:0;
+  margin:0;
+
+  line-height:1;
+  font-size:1rem;
+
+  transition:.2s ease;
+}
+.social-button i{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  width:100%;
+  height:100%;
+
+  margin:0;
+  padding:0;
+
+  line-height:1;
+}
+
+.social-button i::before{
+  display:block;
+  line-height:1;
+}
+
+.social-button:hover{
+  background:#fff;
+  color:var(--wine)!important;
+  transform:translateY(-2px);
+}
+
+.top-whatsapp{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  min-height:34px;
+  padding:0 13px;
+  margin-left:4px;
+
+  border-radius:999px;
+  background:#25D366;
+  color:#fff!important;
+
+  font-size:.74rem;
+  font-weight:800;
+
+  box-shadow:0 5px 16px rgba(0,0,0,.13);
+  transition:.2s ease;
+}
+
+.top-whatsapp i{
+  font-size:1rem;
+}
+
+.top-whatsapp:hover{
+  background:#20ba59;
+  transform:translateY(-1px);
+}
+
+@media(max-width:767.98px){
+  .topbar-inner{
+    justify-content:center;
+  }
+
+  .topbar-message,
+  .social-label{
+    display:none;
+  }
+
+  .topbar-social{
+    width:100%;
+    justify-content:center;
+  }
+
+  .social-button{
+    width:32px;
+    height:32px;
+  }
+
+  .top-whatsapp{
+    min-height:36px;
+    padding:0 14px;
+  }
+}
+
+@media(max-width:390px){
+  .top-whatsapp span{
+    display:none;
+  }
+
+  .top-whatsapp{
+    width:34px;
+    padding:0;
+    justify-content:center;
+  }
+}
+
+
+/* =========================================================
+   EXPERIENCIA MULTIMEDIA - VIDEOS AUTOMÁTICOS
+   ========================================================= */
+
+.media-experience{
+  background:var(--beige);
+}
+
+/* DISTRIBUCIÓN DE LOS 3 VIDEOS */
+.media-grid{
+  display:grid;
+  grid-template-columns:1.25fr .75fr;
+  grid-template-rows:280px 280px;
+  gap:18px;
+}
+
+/* TARJETAS */
+.media-card{
+  position:relative;
+  overflow:hidden;
+  border-radius:16px;
+  background:#000;
+  min-width:0;
+}
+
+/* VIDEO GRANDE DE FABRICACIÓN */
+.media-card-large{
+  grid-row:1/3;
+}
+
+/* VIDEOS */
+.media-card video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+/* OSCURECIMIENTO SUAVE PARA QUE EL TEXTO SE LEA */
+.media-overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    to top,
+    rgba(20,12,10,.72),
+    rgba(20,12,10,.05) 65%
+  );
+  pointer-events:none;
+}
+
+/* TEXTO */
+.media-copy{
+  position:absolute;
+  left:24px;
+  right:24px;
+  bottom:22px;
+  z-index:2;
+  color:#fff;
+}
+
+/* TEXTO PEQUEÑO */
+.media-copy small{
+  display:block;
+  font-size:.95rem;
+  letter-spacing:.15em;
+  font-weight:850;
+  color:#A4202B;
+  margin-bottom:6px;
+}
+
+/* TÍTULO */
+.media-copy strong{
+  display:block;
+  font-family:"Aileron","Manrope",sans-serif;
+  font-size:1.8rem;
+  line-height:1.1;
+  font-weight:800;
+}
+
+/* TÍTULO DEL VIDEO GRANDE */
+.media-card-large .media-copy strong{
+  font-size:2.5rem;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media(max-width:991.98px){
+
+  .media-grid{
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:420px 260px;
+  }
+
+  .media-card-large{
+    grid-column:1/3;
+    grid-row:auto;
+  }
+
+}
+
+/* =========================================================
+   CELULAR
+   ========================================================= */
+
+@media(max-width:767.98px){
+
+  .media-grid{
+    grid-template-columns:1fr;
+    grid-template-rows:360px 260px 260px;
+  }
+
+  .media-card-large{
+    grid-column:auto;
+  }
+
+  .media-copy{
+    left:18px;
+    right:18px;
+    bottom:18px;
+  }
+
+  .media-copy strong,
+  .media-card-large .media-copy strong{
+    font-size:1.75rem;
+  }
+
+}
+
+/* =========================================================
+   CELULARES PEQUEÑOS
+   ========================================================= */
+
+@media(max-width:430px){
+
+  .media-grid{
+    grid-template-rows:320px 240px 240px;
+  }
+
+  .media-copy strong,
+  .media-card-large .media-copy strong{
+    font-size:1.5rem;
+  }
+
+}
+/* CARRUSEL HORIZONTAL / SCROLLER */
+
+
+.room-scroller{
+  display:flex;
+  gap:18px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  padding:0 max(20px, calc((100vw - 1240px)/2)) 18px;
+  scrollbar-width:thin;
+  scrollbar-color:var(--red) transparent;
+}
+
+.room-card{
+  min-width:min(430px,82vw);
+  aspect-ratio:4 / 5;
+  position:relative;
+  overflow:hidden;
+  border-radius:16px;
+  scroll-snap-align:start;
+  background:#000;
+}
+
+.room-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+  transition:.45s ease;
+}
+
+
+@media(max-width:767.98px){
+  .room-card{
+    min-width:85vw;
+    aspect-ratio:4 / 5;
+  }
+}
+.room-card:hover img{
+  transform:scale(1.035);
+}
+
+.room-card::after{
+  display:none;
+}
+
+.room-card div{
+  position:absolute;
+  left:22px;
+  right:22px;
+  bottom:20px;
+  z-index:2;
+  color:#fff;
+}
+
+.room-card span{
+  font-size:.65rem;
+  font-weight:850;
+  letter-spacing:.14em;
+}
+
+.room-card h3{
+  margin:3px 0 0;
+  font-family:"DM Serif Display",serif;
+  font-size:2rem;
+}
+
+/* PRODUCT INTERACTION */
+.product-catalog-link{
+  position:relative;
+  display:block;
+  overflow:hidden;
+}
+
+.product-catalog-link::before{
+  content:"Ver catálogo";
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-40%);
+  z-index:3;
+  opacity:0;
+  padding:10px 16px;
+  border-radius:999px;
+  background:rgba(255,255,255,.94);
+  color:var(--wine);
+  font-size:.74rem;
+  font-weight:850;
+  transition:.22s ease;
+  pointer-events:none;
+}
+
+.product-catalog-link:hover::before{
+  opacity:1;
+  transform:translate(-50%,-50%);
+}
+
+.product-catalog-link img{
+  transition:.35s ease;
+}
+
+.product-catalog-link:hover img{
+  filter:brightness(.78);
+  transform:scale(1.025);
+}
+
+
+
+.catalog-link{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  white-space:nowrap;
+  font-weight:800;
+}
+
+.catalog-link i{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1rem;
+  line-height:1;
+}
+
+
+
+
+/* =========================================================
+   AILERON PARA TITULOS GRANDES
+   ========================================================= */
+.hero-copy h1,
+.hero-copy h2,
+.section-heading h2,
+.section-main-title,
+.category-card h3,
+.overlay-copy h3,
+.product-body h3,
+.store-card h3,
+.media-copy strong,
+.room-card h3,
+.social-contact-strip h2{
+  font-family:"Aileron","Manrope",sans-serif !important;
+  font-weight:800;
+  letter-spacing:-.025em;
+}
+
+/* =========================================================
+   CONTACTO DIRECTO + REDES
+   ========================================================= */
+.social-contact-strip{
+  background:var(--beige);
+  padding:72px 0;
+  border-top:1px solid var(--line);
+}
+
+.social-contact-inner{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;
+  gap:48px;
+}
+
+.social-contact-strip h2{
+  margin:0 0 10px;
+  color:var(--ink);
+  font-size:clamp(2.5rem,4.5vw,4.5rem);
+  line-height:.95;
+}
+
+.social-contact-strip p{
+  margin:0;
+  color:var(--muted);
+  line-height:1.7;
+}
+
+.social-contact-actions{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.social-cta{
+  min-width:180px;
+}
+
+.social-cta{
+  min-height:64px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:14px 16px;
+  border:1px solid rgba(118,34,47,.16);
+  border-radius:12px;
+  background:#fff;
+  color:var(--wine);
+  font-weight:800;
+  box-shadow:0 8px 24px rgba(42,20,25,.06);
+  transition:.2s ease;
+}
+
+.social-cta i{font-size:1.25rem}
+
+.social-cta:hover{
+  transform:translateY(-3px);
+  border-color:var(--red);
+  color:var(--red);
+  box-shadow:0 12px 28px rgba(42,20,25,.10);
+}
+
+.social-cta.whatsapp{
+  background:#25D366;
+  color:#fff;
+  border-color:#25D366;
+}
+
+.social-cta.whatsapp:hover{
+  background:#20ba59;
+  color:#fff;
+  border-color:#20ba59;
+}
+
+@media(max-width:767.98px){
+  .social-contact-inner{
+    grid-template-columns:1fr;
+    gap:28px;
+  }
+
+  .social-contact-actions{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+@media(max-width:420px){
+  .social-contact-actions{
+    grid-template-columns:1fr;
+  }
+}
+
+/* Tarjetas de locales: marca e información independientes */
+.store-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  min-width: 0;
+  border-radius: 16px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.store-card:hover { transform: translateY(-5px); box-shadow: 0 16px 36px rgba(45,20,25,.12); }
+.store-brand-panel {
+  height: 230px;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-bottom: 1px solid rgba(118,34,47,.10);
+  overflow: hidden;
+}
+.store-card .store-brand-logo {
+  display: block;
+  width: 100%; height: 100%; max-width: none;
+  margin: 0; object-fit: contain; object-position: center;
+  opacity: 1;
+  transition: transform .35s ease;
+}
+.store-card:hover .store-brand-logo { transform: scale(1.035); }
+.store-card.principal .store-brand-panel { padding-top: 38px; }
+.store-card .principal-label { z-index: 1; }
+.store-info { padding: 22px 24px 24px; flex: 1; display: flex; flex-direction: column; }
+.store-info > span { color: var(--red); font-size: .75rem; font-weight: 800; }
+.store-info h3 { margin: 0 0 4px; }
+.store-info 
+.store-info 
+.store-card .btn-outline-brand { background-color: #fff; }
+@media(max-width:767.98px) { .store-brand-panel { height: 215px; } .store-info { padding: 20px; } }
+@media(prefers-reduced-motion:reduce) { .store-card, .store-card .store-brand-logo { transition: none; } .store-card:hover, .store-card:hover .store-brand-logo { transform: none; } }
+
+/* UBICACION PENDIENTE */
+.store-buttons .btn.disabled{
+  opacity:.55;
+  cursor:not-allowed;
+  pointer-events:none;
+}
+
+
+/* ACCESIBILIDAD Y PULIDO FINAL */
+a:focus-visible,
+button:focus-visible{
+  outline:3px solid rgba(164,32,43,.35);
+  outline-offset:3px;
+}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,
+  *::before,
+  *::after{
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+  }
+}
+
+.media-card,
+.room-card,
+.product-card{
+  box-shadow:none !important;
+  filter:none !important;
+}
+
+.media-card::before,
+.media-card::after,
+.room-card::before,
+.room-card::after,
+.product-card::before,
+.product-card::after,
+.media-overlay{
+  box-shadow:none !important;
+  filter:none !important;
+}
+
+
+
+
+
+
+
+/* =========================================================
+   BOTONES DE LOCALES - TAMAÑO IDÉNTICO
+   ========================================================= */
+.store-info .store-buttons,
+.store-card .store-buttons{
+  display:grid !important;
+  grid-template-columns:repeat(2, minmax(0, 1fr)) !important;
+  gap:10px !important;
+  width:100% !important;
+  margin-top:auto !important;
+}
+
+.store-info .store-buttons .btn,
+.store-card .store-buttons .btn{
+  width:100% !important;
+  min-width:0 !important;
+  min-height:40px !important;
+  margin:0 !important;
+  padding:8px 10px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:8px !important;
+  text-align:center !important;
+  white-space:nowrap !important;
+}
+
+@media(max-width:420px){
+  .store-info .store-buttons,
+  .store-card .store-buttons{
+    grid-template-columns:1fr !important;
+  }
+}
+
+
+
+
+
+/* Cinco tarjetas iguales en escritorio grande */
+.catalog-grid{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:18px;
+  align-items:stretch;
+}
+
+/* Todas las tarjetas con exactamente la misma estructura */
+.catalog-grid .product-card{
+  height:100%;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.18);
+}
+
+/* Fotografías uniformes */
+.catalog-grid .product-card img{
+  width:100%;
+  aspect-ratio:1 / 1;
+  height:auto;
+  object-fit:cover;
+}
+
+/* El cuerpo ocupa el espacio restante */
+.catalog-grid .product-body{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  padding:18px;
+}
+
+.catalog-grid .product-body h3{
+  min-height:2.3em;
+}
+
+.catalog-grid .product-body p{
+  flex:1;
+  margin-bottom:14px;
+}
+
+.catalog-grid .product-body a{
+  margin-top:auto;
+  align-self:flex-start;
+}
+
+/* Laptop / tablet horizontal */
+@media(max-width:1199.98px){
+  .catalog-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+}
+
+/* Tablet vertical */
+@media(max-width:767.98px){
+  .catalog-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:14px;
+  }
+
+  .catalog-section .section-heading{
+    align-items:flex-start;
+  }
+}
+
+/* Celulares */
+@media(max-width:575.98px){
+  .catalog-grid{
+    grid-template-columns:1fr;
+  }
+
+  .catalog-grid .product-card img{
+    aspect-ratio:4 / 3;
+  }
+
+  .catalog-grid .product-body h3{
+    min-height:auto;
+  }
+
+  .catalog-link{
+    white-space:normal;
+  }
+}
+
+
+/* =========================================================
+   FONDO DEFINITIVO - DESLIZA, DESCUBRE E INSPÍRATE
+   ========================================================= */
+section
+
+section.room-slider-section .section-heading h2,
+section.room-slider-section .section-heading p,
+section.room-slider-section .section-heading .eyebrow{
+  color:#FFFFFF !important;
+}
+
+section.room-slider-section .room-scroller{
+  background:transparent !important;
+}
+
+
+/* =========================================================
+   CATÁLOGO DESTACADO - FONDO ROJO DEFINITIVO
+   ========================================================= */
+
+
+section#catalogo.catalog-section .section-heading h2,
+section#catalogo.catalog-section .catalog-eyebrow,
+section#catalogo.catalog-section .catalog-link{
+  color:#FFFFFF !important;
+}
+
+section#catalogo.catalog-section .catalog-link:hover{
+  color:#F4EBDD !important;
+}
+
+/* Mantener las tarjetas blancas y legibles */
+section#catalogo.catalog-section .product-card{
+  background:#FFFFFF !important;
+  color:#1D1D1A;
+}
+
+/* Rejilla responsive del catálogo */
+section#catalogo.catalog-section .catalog-grid{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:18px;
+  align-items:stretch;
+}
+
+section#catalogo.catalog-section .product-card{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+}
+
+section#catalogo.catalog-section .product-card img{
+  width:100%;
+  aspect-ratio:1 / 1;
+  object-fit:cover;
+}
+
+section#catalogo.catalog-section .product-body{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+
+section#catalogo.catalog-section .product-body p{
+  flex:1;
+}
+
+section#catalogo.catalog-section .product-body a{
+  margin-top:auto;
+}
+
+@media(max-width:1199.98px){
+  section#catalogo.catalog-section .catalog-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+}
+
+@media(max-width:767.98px){
+  section#catalogo.catalog-section .catalog-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:14px;
+  }
+}
+
+@media(max-width:575.98px){
+  section#catalogo.catalog-section .catalog-grid{
+    grid-template-columns:1fr;
+  }
+
+  section#catalogo.catalog-section .product-card img{
+    aspect-ratio:4 / 3;
+  }
+}
+
+
+/* =========================================================
+   FIX DEFINITIVO CATÁLOGO DESTACADO
+   ========================================================= */
+html body section#catalogo.catalog-section,
+html body #catalogo.catalog-section,
+html body section#catalogo{
+  background:#A4202B !important;
+  background-color:#A4202B !important;
+  background-image:none !important;
+}
+
+html body section#catalogo .container{
+  background:transparent !important;
+}
+
+html body section#catalogo .section-heading,
+html body section#catalogo .catalog-grid{
+  background:transparent !important;
+}
+
+html body section#catalogo .section-heading h2,
+html body section#catalogo .catalog-eyebrow,
+html body section#catalogo .catalog-link,
+html body section#catalogo .catalog-link i{
+  color:#FFFFFF !important;
+}
+
+html body section#catalogo .product-card{
+  background:#FFFFFF !important;
+}
+
+
+/* =========================================================
+   SOLUCIONES PARA EMPRESAS - FONDO BEIGE DEFINITIVO
+   ========================================================= */
+html body section
+
+html body section.room-slider-section .section-heading h2,
+html body section.room-slider-section .section-heading p,
+html body section.room-slider-section .section-heading .eyebrow{
+  color:#1D1D1A !important;
+}
+
+html body section.room-slider-section .room-scroller{
+  background:transparent !important;
+}
+
+
+/* =========================================================
+   EMPRESAS - TONO OSCURO ORIGINAL
+   ========================================================= */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   EMPRESAS - ESTILO OSCURO DEFINITIVO
+   ========================================================= */
+html body section#empresas.business-section{
+  background:#1D1D1A !important;
+  background-color:#1D1D1A !important;
+  background-image:none !important;
+  color:#FFFFFF !important;
+}
+
+html body section#empresas.business-section .business-title,
+html body section#empresas.business-section .business-eyebrow{
+  color:#FFFFFF !important;
+}
+
+html body section#empresas.business-section .business-copy{
+  color:rgba(255,255,255,.78) !important;
+  line-height:1.8;
+}
+
+html body section#empresas.business-section .business-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+html body section#empresas.business-section .business-tags span{
+  color:#FFFFFF !important;
+  border:1px solid rgba(255,255,255,.25) !important;
+  background:transparent !important;
+  padding:7px 11px;
+  border-radius:999px;
+  font-size:.78rem;
+}
+
+html body section#empresas.business-section .btn-business{
+  background:#F4EBDD !important;
+  color:#76222F !important;
+  border:1px solid #F4EBDD !important;
+  border-radius:7px;
+  font-weight:800;
+}
+
+html body section#empresas.business-section .btn-business:hover{
+  background:#FFFFFF !important;
+  color:#76222F !important;
+  border-color:#FFFFFF !important;
+}
+
+html body section#empresas.business-section .business-image{
+  width:100%;
+  height:550px;
+  object-fit:cover;
+  border-radius:16px;
+}
+
+@media(max-width:991.98px){
+  html body section#empresas.business-section .business-image{
+    height:460px;
+  }
+}
+
+@media(max-width:575.98px){
+  html body section#empresas.business-section .business-image{
+    height:340px;
+  }
+
+  html body section#empresas.business-section .btn-business{
+    width:100%;
+  }
+}
+/* =========================================================
+   CATÁLOGO - CONTENIDO MÁS COMPACTO
+   ========================================================= */
+
+.catalog-grid .product-body{
+  display:block !important;
+  padding:18px !important;
+}
+
+.catalog-grid .product-body > span{
+  display:block;
+  margin-bottom:5px;
+}
+
+.catalog-grid .product-body h3{
+  min-height:0 !important;
+  margin:4px 0 8px !important;
+  line-height:1.15;
+}
+
+.catalog-grid .product-body p{
+  flex:none !important;
+  margin:0 0 10px !important;
+  line-height:1.45;
+}
+
+.catalog-grid .product-body a{
+  margin-top:0 !important;
+  display:inline-block;
+  align-self:auto !important;
+}
+.business-title{
+  margin-bottom:22px !important;
+}
+
+.business-copy{
+  margin-top:0 !important;
+}
+
+
+
+
+/* =========================================================
+   TABLEROS RH
+   ========================================================= */
+
+.rh-section{
+  background:#F4EBDD;
+  padding:90px 0;
+}
+
+.rh-eyebrow{
+  color:#A4202B !important;
+  font-size:.95rem;
+  font-weight:850;
+  letter-spacing:.15em;
+}
+
+.rh-title{
+  color:#1D1D1A;
+  margin-top:12px !important;
+  margin-bottom:25px !important;
+  line-height:1.05;
+}
+
+.rh-copy{
+  color:#1D1D1A;
+  font-size:1rem;
+  line-height:1.7;
+  margin-bottom:16px;
+}
+
+.rh-image{
+  width:100%;
+  aspect-ratio:5 / 4;
+  object-fit:cover;
+  object-position:center;
+  border-radius:16px;
+  display:block;
+}
+
+.rh-button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  margin-top:12px;
+  background:#A4202B;
+  color:#FFFFFF;
+}
+
+.rh-button i{
+  font-size:1.2rem;
+}
+
+@media(max-width:767.98px){
+
+  .rh-section{
+    padding:55px 0;
+  }
+
+  .rh-title{
+    font-size:2.5rem;
+  }
+
+  .rh-image{
+    aspect-ratio:5 / 4;
+  }
+
+  .rh-button{
+    width:100%;
+  }
+
+}
+
+
+ /* =========================================================
+    TABLEROS RH
+    ========================================================= */
+
+.rh-section{
+  position:relative;
+  background:#F4EBDD;
+  padding:90px 0;
+  overflow:hidden;
+}
+
+/* LOGO RH */
+.rh-logo{
+  position:absolute;
+  top:28px;
+  right:35px;
+  width:80px;
+  height:auto;
+  object-fit:contain;
+  z-index:3;
+}
+
+/* TEXTOS */
+.rh-eyebrow{
+  color:#A4202B !important;
+  font-size:.95rem;
+  font-weight:850;
+  letter-spacing:.15em;
+}
+
+.rh-title{
+  color:#1D1D1A;
+  margin-top:12px !important;
+  margin-bottom:25px !important;
+  line-height:1.05;
+}
+
+.rh-copy{
+  color:#1D1D1A;
+  font-size:1rem;
+  line-height:1.7;
+  margin-bottom:16px;
+}
+
+/* IMAGEN */
+.rh-image{
+  width:100%;
+  aspect-ratio:5 / 4;
+  object-fit:cover;
+  object-position:center;
+  border-radius:16px;
+  display:block;
+}
+
+/* BOTONES */
+.rh-actions{
+  display:flex;
+  align-items:stretch;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:24px;
+}
+
+.rh-button,
+.rh-catalog-button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+
+  height:48px;
+  padding:0 22px;
+
+  border-radius:10px;
+  font-weight:700;
+  line-height:1;
+  margin:0 !important;
+  box-sizing:border-box;
+}
+
+.rh-button,
+.rh-catalog-button{
+  min-width:205px;
+}
+
+/* WHATSAPP */
+.rh-button{
+  background:#A4202B;
+  color:#FFFFFF;
+  border:2px solid #A4202B;
+}
+
+/* CATÁLOGO */
+.rh-catalog-button{
+  background:transparent;
+  color:#A4202B;
+  border:2px solid #A4202B;
+}
+
+.rh-catalog-button:hover{
+  background:#A4202B;
+  color:#FFFFFF;
+}
+
+/* TABLET */
+@media(max-width:991.98px){
+
+  .rh-logo{
+    width:90px;
+    top:20px;
+    right:25px;
+  }
+
+}
+
+/* CELULAR */
+@media(max-width:767.98px){
+
+  .rh-section{
+    padding:65px 0 55px;
+  }
+
+  .rh-logo{
+    top:15px;
+    right:18px;
+    width:70px;
+  }
+
+  .rh-title{
+    font-size:2.4rem;
+  }
+
+  .rh-actions{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .rh-button,
+  .rh-catalog-button{
+    width:100%;
+  }
+
+  .rh-image{
+    margin-top:10px;
+  }
+
+}
+
+/* FONDO BEIGE DE LA BARRA DE NAVEGACIÓN */
+.navbar{
+  background:#F4EBDD !important;
+  background-color:#F4EBDD !important;
+}
+
+/* ALINEACIÓN DE BOTONES - FÁBRICA PRINCIPAL */
+a.btn-outline-brand[href="#puntos"]{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  margin:0 !important;
+}
+
+/* Instagram de los puntos de venta */
+.store-card:not(.principal) .store-buttons .btn-brand{
+  grid-column:1 / -1;
+}
+.store-buttons .store-instagram:hover,
+.store-buttons .store-instagram:focus-visible{
+  background:var(--wine);
+  color:#fff;
+}
+/* Alineación de los botones de los locales en pantallas amplias */
+@media(min-width:768px){
+  .store-card.principal .store-buttons{
+    padding-bottom:50px;
+  }
+}
+/* El destino de Mecedoras queda visible debajo de la navegación fija. */
+#mecedoras{
+  scroll-margin-top:24px;
+}
